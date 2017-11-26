@@ -41,3 +41,4 @@
 3. 각자의 작업물을 자신의 브랜치에 Push하고 Pull Request를 통해 Master Branch에 병합한다.
 
 # 개발일지
+[링크](https://github.com/nam1004/TeamManagement/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
